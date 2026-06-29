@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>jp.co.extreme</groupId>
+  <artifactId>csv-utility-examples</artifactId>
+  <version>1.0.0</version>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <maven.compiler.source>8</maven.compiler.source>
+    <maven.compiler.target>8</maven.compiler.target>
+  </properties>
+
+
+  <dependencies>
+
+    <dependency>
+      <groupId>org.apache.ant</groupId>
+      <artifactId>ant</artifactId>
+      <version>1.10.15</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.bcel</groupId>
+      <artifactId>bcel</artifactId>
+      <version>6.11.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.commons</groupId>
+      <artifactId>commons-lang3</artifactId>
+      <version>3.20.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>
+      <artifactId>log4j-core</artifactId>
+      <version>2.25.2</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.poi</groupId>
+      <artifactId>poi-ooxml</artifactId>
+      <version>5.5.1</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.tika</groupId>
+      <artifactId>tika-app</artifactId>
+      <version>2.9.4</version>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-base</artifactId>
+      <version>0.8.4</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/extreme-base-0.8.4.jar</systemPath>
+    </dependency>
+
+   <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-poi</artifactId>
+      <version>0.8.4</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/extreme-poi-0.8.4.jar</systemPath>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-nlp-base</artifactId>
+      <version>0.8.4</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/extreme-nlp-base-0.8.4.jar</systemPath>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>csv-utility</artifactId>
+      <version>1.0.0</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/csv-utility-1.0.0.jar</systemPath>
+    </dependency>
+
+  </dependencies>
+
+</project>
