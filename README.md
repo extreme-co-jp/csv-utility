@@ -29,6 +29,8 @@ Java 8 and see the [pom.xml](pom.xml)
 ## Version History
 - 1.0.0
     - Initial Release
+- 1.0.1
+    - Update accompanying the update of the base library.
 
 ## License
 See the [LICENSE.md](LICENSE.md) file for details.

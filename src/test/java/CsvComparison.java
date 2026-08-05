@@ -2,7 +2,6 @@ import java.io.*;
 import org.apache.logging.log4j.*;
 import jp.co.extreme.base.log.*;
 import jp.co.extreme.base.log.log4j.*;
-import jp.co.extreme.base.runtime.*;
 import jp.co.extreme.module.tbcp.common.*;
 
 
@@ -18,14 +17,15 @@ public class CsvComparison {
     BsLogger logger = new BsLoggerLog4j(l4jLogger);
 
     // Setup target files.
-    File file1 = new File(BsRuntimeUtil.getUserDir(), "test_data/test1.csv");
-    File file2 = new File(BsRuntimeUtil.getUserDir(), "test_data/test2.csv");
+    File userDir = new File(System.getProperty("user.dir"));
+    File file1 = new File(userDir, "test_data/test1.csv");
+    File file2 = new File(userDir, "test_data/test2.csv");
 
     // Setup conditions.
     TbcpCondition condition = new TbcpCondition();
     condition.workbook1 = true;
     condition.csv = true;
-    condition.exportDir = new File(System.getProperty("user.home"));
+    condition.outputDir = new File(System.getProperty("user.home"));
 
     // Comparison execution.
     TbcpCsvComparator csvComparator = new TbcpCsvComparator();
